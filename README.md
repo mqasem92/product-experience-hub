@@ -16,7 +16,7 @@ The Product Experience Builder is not installed yet? Start with its [installatio
 
 | Product | Demos and guides | Documentation |
 |---|---|---|
-| [Informatica](products/informatica.md) | Glossary guides | Yes |
+| [Informatica](products/informatica.md) | None yet | Yes |
 | [MuleSoft](products/mulesoft.md) | None yet | Yes |
 
 **You have it already?** A newer version is a new file. Syncing it never changes the demos and guides you made, and asks before it replaces anything.

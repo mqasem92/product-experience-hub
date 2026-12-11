@@ -2,9 +2,7 @@
 
 ## Reference Bundles (`workspace/inbox/bundles/`)
 
-| Bundle | What is inside | Version | Needs | Download |
-|---|---|---|---|---|
-| **Glossary guides** | 3 guides in Data Governance and Catalog: create a glossary domain, a subdomain, a business term | 1 | Product Experience Builder 1.0.0 | [cdgc-glossary-v1.pxbundle](https://github.com/mqasem92/product-experience-hub/releases/download/cdgc-glossary-v1/cdgc-glossary-v1.pxbundle) |
+None yet.
 
 ## Knowledge Package (`workspace/inbox/knowledge/`)
 
