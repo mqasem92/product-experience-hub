@@ -14,16 +14,19 @@ Official IDMC guides, so that PEB can explain Informatica features accurately an
 
 | Area | Covers |
 |---|---|
-| **Data governance and catalog** | Cloud Data Governance and Catalog: assets, discovery, profiling, data quality, access, AI governance |
+| **Data governance and catalog** | Cloud Data Governance and Catalog; Metadata Command Center, with a configuration guide for each catalog source |
+| **Data integration and connectors** | Cloud Data Integration: mappings, tasks, taskflows, connections, CLAIRE Copilot; connector guides |
+| **Application integration** | Cloud Application Integration, API Center, B2B Gateway |
+| **Master data management** | Business 360 Console; Customer 360, Product 360, Supplier 360, Reference 360, Multidomain MDM |
+| **Data quality, profiling and validation** | Cloud Data Quality, Cloud Data Profiling, Data Validation |
+| **PowerCenter modernization** | Cloud Data Integration for PowerCenter |
 | **Data marketplace** | Cloud Data Marketplace: setup, data collections, bulk creation, API |
-| **Master data management** | Customer 360, Product 360, Supplier 360, Reference 360, Multidomain MDM |
-| **Data integration** | Cloud Data Integration: mappings, tasks, taskflows, connections, CLAIRE Copilot |
 | **Data ingestion and replication** | Database, application, file and streaming |
-| **Platform administration** | Users, organizations, runtime environments, Secure Agent |
+| **Platform administration** | Users, organizations, runtime environments, Secure Agent, monitoring |
 
-**Version 3** · 57 guides · 13.4 MB · [Full details](https://github.com/mqasem92/product-experience-hub/releases/tag/informatica-kb-v3)
+**Version 4** · 707 guides · 51.0 MB · [Full details](https://github.com/mqasem92/product-experience-hub/releases/tag/informatica-kb-v4)
 
-**[⬇ Download Informatica Knowledge Base v3](https://github.com/mqasem92/product-experience-hub/releases/download/informatica-kb-v3/informatica-v3.kb.zip)**
+**[⬇ Download Informatica Knowledge Base v4](https://github.com/mqasem92/product-experience-hub/releases/download/informatica-kb-v4/informatica-v4.kb.zip)**
 
 Move the file, without unzipping it, to `workspace/inbox/knowledge/` and say "Sync my inbox" in Claude Code.
 
